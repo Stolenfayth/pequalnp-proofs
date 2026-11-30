@@ -4227,8 +4227,8 @@ def p4bMoves := dagMoves p4bMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p4bAutos : DagMovesOK p4bMask p4bGoal 256 p4bMoves := dagMovesOfCheck (by decide +kernel)
-def p4bSample : DagSample := (0x399d8f45909948f6592d9647a34198c878781e070ea7629968f85e3d1d8ba710e964ae761f1d8ee762e970f41a1e0d06a3129958e6713e9e4aa711f0782e151d8e8f4721a854ea710e854aa541d8e4f43a,36)
-def p4bTags := dagTraceTags p4bMask 36 (dagTagBases p4bStock 0xf97fe3c54874dcdcd359b230a8384d9ea32ca279d22c1580605d3a 0xd87d73c55d7d8ddaf35d9eb8acb05d7ecf3cfa29d33c3be6767dbe 36) 9 p4bData
+def p4bSample : DagSample := (0x98c82e12198442610399c8aa5c1f0d87c1e1e1d0785c198c436190b85878151e05066120d8486a310e8783a191e07878361e0e46a390e8e4f878198e8363a1e070fa791e0d0763a3d1e0ba5c3d1686a340e854f4721a8542e15299487c3a2a944f43a3d9e4aa15,46)
+def p4bTags := dagTraceTags p4bMask 46 (dagTagBases p4bStock 0xcc00044e4aa2a811fde51605503bfde0581f38b0296c1cb09ac3124d080d14e102cb 0xc000044e4bcaf9d3dbed9603d6bedfec591f39ff396d9fb398031a5dbf0e7c6d56eb 46) 9 p4bData
 def p4bCheck := dagCheckNode p4bMask p4bGoal none (dagKnownCloses p4bGoal p4bCuts) 289 p4bStates p4bMoves p4bLinks p4bSample p4bTags
 def p4bRootAt (token : Nat) : Bool :=
   let s := rootState p4bStock 9 token
