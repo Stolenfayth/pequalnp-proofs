@@ -4218,8 +4218,8 @@ def p1bMoves := dagMoves p1bMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p1bAutos : DagMovesOK p1bMask p1bGoal 256 p1bMoves := dagMovesOfCheck (by decide +kernel)
-def p1bSample : DagSample := (0x3b058a642299c8460311988fc5e399487c0e29948363a0d82cec6e279786e361f0b89e6e3592cae472d9685e2e1381c1e4b3b158e67207838fc6e3190c26033b1c87c36,30)
-def p1bTags := dagTraceTags p1bMask 30 (dagTagBases p1bStock 0x6e99e768a15c453a6cc230c15eed30851f5ac4408330c 0xe699e36a7c5a6dbe7f6635c15aed31851f5ecdebb7f6c 30) 9 p1bData
+def p1bSample : DagSample := (0x7938a6723b11c46321180826021980c560b3b1581e2e1b8d89e5e2b91cc6621f0b8a6521381c1e0e3190cec661f078360b3d9e87c360782cec722791cec36,28)
+def p1bTags := dagTraceTags p1bMask 28 (dagTagBases p1bStock 0xe09d326506613550b10b581524e8a0fad932308a4a 0x609d3273ba6bb566ab1f581524faa0fad9fdf7de6a 28) 9 p1bData
 def p1bCheck := dagCheckNode p1bMask p1bGoal none (dagKnownCloses p1bGoal p1bCuts) 175 p1bStates p1bMoves p1bLinks p1bSample p1bTags
 def p1bRootAt (token : Nat) : Bool :=
   let s := rootState p1bStock 9 token
