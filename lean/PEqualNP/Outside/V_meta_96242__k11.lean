@@ -3748,8 +3748,8 @@ def p2a6bMoves := dagMoves p2a6bMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p2a6bAutos : DagMovesOK p2a6bMask p2a6bGoal 256 p2a6bMoves := dagMovesOfCheck (by decide +kernel)
-def p2a6bSample : DagSample := (0x2c960b249389c0d4683592cd24b3110ca6432890cc44228960c45228948b44b311a0a24931128c6612d160d26139148b44a29948d268391c0b45234924e261,28)
-def p2a6bTags := dagTraceTags p2a6bMask 28 (dagTagBases p2a6bStock 0x3002519a0382acdc27a520fdc8e44f85503 0x3e52d9be1ad2eddc043561b56eeceda9533 28) 7 p2a6bData
+def p2a6bSample : DagSample := (0x3d1e0f27828940d64b2d92cc4432890cc44228904c45228948d24b2d12cc46828960c44a28924c6612d160e452349a0e2612d128d2612d148c46029948d249,28)
+def p2a6bTags := dagTraceTags p2a6bMask 28 (dagTagBases p2a6bStock 0xc0044d4e06230ad81faa11f7912a1e98c51 0xd5555d5eaaab6ad8182b99d4d72e7ab2cd3 28) 7 p2a6bData
 def p2a6bCheck := dagCheckNode p2a6bMask p2a6bGoal none (dagKnownCloses p2a6bGoal p2a6bCuts) 66 p2a6bStates p2a6bMoves p2a6bLinks p2a6bSample p2a6bTags
 def p2a6bRootAt (token : Nat) : Bool :=
   let s := rootState p2a6bStock 7 token
@@ -4336,8 +4336,8 @@ def p2aMoves := dagMoves p2aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p2aAutos : DagMovesOK p2aMask p2aGoal 256 p2aMoves := dagMovesOfCheck (by decide +kernel)
-def p2aSample : DagSample := (0x349a034281508cf4582c92cc470150a074220d844364b351a0524b391e0c6430c824b4123192cc4612992c56221d048321328960d4780d8cc540a389c0340b2c960c452388c4d24931108a61334984360b3198452281d8cce2611d0e0a6521582cc422,44)
-def p2aTags := dagTraceTags p2aMask 44 (dagTagBases p2aStock 0x9c7ce32da94e72851a22f914890fae42cda7aa35914a2955bcd4d2728d6e4937b2 0x9c2de32fe95b73cd967afb59cb2eba53cfbf31dd936a77edf9d4daf88d6b6ab7f6 44) 9 p2aData
+def p2aSample : DagSample := (0x34100c84052010c80452281502c320b2d160b44a34924520b148e0c45228948c46828960c44a289243218389c0e633150a054220c84432093190c540a391c0a643349a0d2612d148c42229948341838984763314824e4521c8e0c6610d028a211,43)
+def p2aTags := dagTraceTags p2aMask 43 (dagTagBases p2aStock 0x73f417d4a04090f0b4ccc11d39116b21fe7c9484a81ab229a7291b3024e50e5 0x73f617f4a963d4f3b4fcd38579997b7ffe04f4e5aa162a39e7ab3d3abce72ed 43) 9 p2aData
 def p2aCheck := dagCheckNode p2aMask p2aGoal none (dagKnownCloses p2aGoal p2aCuts) 232 p2aStates p2aMoves p2aLinks p2aSample p2aTags
 def p2aRootAt (token : Nat) : Bool :=
   let s := rootState p2aStock 9 token
