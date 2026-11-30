@@ -3748,8 +3748,8 @@ def p5a6aMoves := dagMoves p5a6aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p5a6aAutos : DagMovesOK p5a6aMask p5a6aGoal 256 p5a6aMoves := dagMovesOfCheck (by decide +kernel)
-def p5a6aSample : DagSample := (0xc0283a150b85430100782c0c0a0c0200c040300830110c0300c0c0982c1a0b0c0240c030301426030e03026110d0481a0c0b0481a0909848360b070301a05,28)
-def p5a6aTags := dagTraceTags p5a6aMask 28 (dagTagBases p5a6aStock 0x70401a88e3e2566130a438c8d4ac684fd15 0xf26a7acda662d76d95a732d99dae680c55d 28) 7 p5a6aData
+def p5a6aSample : DagSample := (0xe8542e150d82c1e0b0c0280c0a0c0200c0403008300c03030260b0682c30110301430090300c34120681426120e0301a090b0482611068303010070302603,28)
+def p5a6aTags := dagTraceTags p5a6aMask 28 (dagTagBases p5a6aStock 0xc0045343e790cac16228a3c98d21f01fa51 0xea555b5ba4d6ced5aaaea75b2d33f018359 28) 7 p5a6aData
 def p5a6aCheck := dagCheckNode p5a6aMask p5a6aGoal none (dagKnownCloses p5a6aGoal p5a6aCuts) 66 p5a6aStates p5a6aMoves p5a6aLinks p5a6aSample p5a6aTags
 def p5a6aRootAt (token : Nat) : Bool :=
   let s := rootState p5a6aStock 7 token
@@ -4336,8 +4336,8 @@ def p5aMoves := dagMoves p5aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p5aAutos : DagMovesOK p5aMask p5aGoal 256 p5aMoves := dagMovesOfCheck (by decide +kernel)
-def p5aSample : DagSample := (0x32112192834520b848b04c0682c0c052482c1c0a209400e032713038140300c30112c14892482182c0c022a9500e052b15026120e0308a0528844360b0e854a2500683026112c120ac5206824b050070308603,37)
-def p5aTags := dagTraceTags p5aMask 37 (dagTagBases p5aStock 0x1a1465026960962cb544d90c1255050c0eca09d695888230e4c91e49 0x125475326b70162ef74ad9b813570b5e1eca69cad1b88a7aac1b5fc9 37) 9 p5aData
+def p5aSample : DagSample := (0x70301a0403810260203808ac542d1480c0a231502c120c030b0522e130260b0682c30110c0240c050300cb8540c8442c142a950964a271280e050c8240e030d04826120e030960b2a8541a0c0980c1a0509844824006824ac522d128b050271308201,44)
+def p5aTags := dagTraceTags p5aMask 44 (dagTagBases p5aStock 0x698138005e06d11e0c894812e81a342ae4a85642d021b56219d2180007e871ba1 0x698138185f167d9e2ea9cc23b99ab52eedca76d2d32bfc465dd29a78060b75fe1 44) 9 p5aData
 def p5aCheck := dagCheckNode p5aMask p5aGoal none (dagKnownCloses p5aGoal p5aCuts) 232 p5aStates p5aMoves p5aLinks p5aSample p5aTags
 def p5aRootAt (token : Nat) : Bool :=
   let s := rootState p5aStock 9 token
@@ -4466,8 +4466,8 @@ def p0a6aMoves := dagMoves p0a6aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p0a6aAutos : DagMovesOK p0a6aMask p0a6aGoal 256 p0a6aMoves := dagMovesOfCheck (by decide +kernel)
-def p0a6aSample : DagSample := (0xd0486c321c0c0782c170b0300c03030300a0c0200c021a0b0542c030880c0a0c0a00c240c0c02c14150a038141a090540a070286814150880c041a0c0340a,28)
-def p0a6aTags := dagTraceTags p0a6aMask 28 (dagTagBases p0a6aStock 0x783ba8ae000d121fb62611e31594c14c069 0x78302daf5a2d93bd92b695a6d5b6ca5d66d 28) 7 p0a6aData
+def p0a6aSample : DagSample := (0x1d0c86c32170b070280c040300c030300c0403008682c150b0300a0302830300309030280308868240d02838141502868300b05054280e0306814150881c0a,28)
+def p0a6aTags := dagTraceTags p0a6aMask 28 (dagTagBases p0a6aStock 0xf067c52c8041643679299276252cc098a83 0xf0604d6dc5576cbc3539b63cad6de3aaab3 28) 7 p0a6aData
 def p0a6aCheck := dagCheckNode p0a6aMask p0a6aGoal none (dagKnownCloses p0a6aGoal p0a6aCuts) 66 p0a6aStates p0a6aMoves p0a6aLinks p0a6aSample p0a6aTags
 def p0a6aRootAt (token : Nat) : Bool :=
   let s := rootState p0a6aStock 7 token
@@ -4534,8 +4534,8 @@ def p1a6aMoves := dagMoves p1a6aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p1a6aAutos : DagMovesOK p1a6aMask p1a6aGoal 256 p1a6aMoves := dagMovesOfCheck (by decide +kernel)
-def p1a6aSample : DagSample := (0xc844782c168b042201a85438141084430111080468150685442090c02442240c050300c1081432091a0901a091c0c01a0c188c06814148241a051a0c03008,28)
-def p1a6aTags := dagTraceTags p1a6aMask 28 (dagTagBases p1a6aStock 0x70042a28f620b260195496c67a548bf8d0c 0x7ad4abacd4b6b3e52b5cd6c60356bab4d6c 28) 7 p1a6aData
+def p1a6aSample : DagSample := (0x1e0b052281a8543a151084430110c04030081080468150685442090c02442240c05042050c03062300683068240682470301a05052091289068300c8241a05,28)
+def p1a6aTags := dagTraceTags p1a6aMask 28 (dagTagBases p1a6aStock 0xc00454c3e62464c118a92b067b293cf9093 0xe8d557cb74ad66d72aad3b0603ad78b569b 28) 7 p1a6aData
 def p1a6aCheck := dagCheckNode p1a6aMask p1a6aGoal none (dagKnownCloses p1a6aGoal p1a6aCuts) 66 p1a6aStates p1a6aMoves p1a6aLinks p1a6aSample p1a6aTags
 def p1a6aRootAt (token : Nat) : Bool :=
   let s := rootState p1a6aStock 7 token
@@ -4602,8 +4602,8 @@ def p2a6aMoves := dagMoves p2a6aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p2a6aAutos : DagMovesOK p2a6aMask p2a6aGoal 256 p2a6aMoves := dagMovesOfCheck (by decide +kernel)
-def p2a6aSample : DagSample := (0xc82474321188830101582c340a1082430091080442110c044540b0982c42220c048300a1080c5228098486211150a026030c8445422188c0540a098447028,28)
-def p2a6aTags := dagTraceTags p2a6aMask 28 (dagTagBases p2a6aStock 0x6004499506232a8f194856c1fa548bf8962 0x6ad4d9dd52b36bdd334b56c182d6aaccf6a 28) 7 p2a6aData
+def p2a6aSample : DagSample := (0x1d0c862300c040560b0d82c42090c02430081080442110c044540b0982c42221080c30120c02852280984854220984470281502862111188854280c8442603,28)
+def p2a6aTags := dagTraceTags p2a6aMask 28 (dagTagBases p2a6aStock 0xc00454ce0612921f18c64981fb291efa093 0xd4d657ceb29ad3bb31d6698183ad5cce69b 28) 7 p2a6aData
 def p2a6aCheck := dagCheckNode p2a6aMask p2a6aGoal none (dagKnownCloses p2a6aGoal p2a6aCuts) 66 p2a6aStates p2a6aMoves p2a6aLinks p2a6aSample p2a6aTags
 def p2a6aRootAt (token : Nat) : Bool :=
   let s := rootState p2a6aStock 7 token
@@ -4670,8 +4670,8 @@ def p3a6aMoves := dagMoves p3a6aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p3a6aAutos : DagMovesOK p3a6aMask p3a6aGoal 256 p3a6aMoves := dagMovesOfCheck (by decide +kernel)
-def p3a6aSample : DagSample := (0x1b0c862301a8542e15108140c05030104203030084201108c06815098540c03030500c121084426121289068241180c26110380c6830118884c241a0502603,28)
-def p3a6aTags := dagTraceTags p3a6aMask 28 (dagTagBases p3a6aStock 0xc02031cf03bc523e1a30681854a93d5c8e1 0xe970b9ef018553b697336968f4ed7968ee9 28) 7 p3a6aData
+def p3a6aSample : DagSample := (0x1b0c846221a8542e15108140c05030100c021080468150985442030300c4230030504211030484a240984868300980c4c241a0504603188c06824098440e03,28)
+def p3a6aTags := dagTraceTags p3a6aMask 28 (dagTagBases p3a6aStock 0xc00454cb067b2a3e62464c118a913cf9093 0xe8d557cb0603aeb74ad65d72aad378b569b 28) 7 p3a6aData
 def p3a6aCheck := dagCheckNode p3a6aMask p3a6aGoal none (dagKnownCloses p3a6aGoal p3a6aCuts) 66 p3a6aStates p3a6aMoves p3a6aLinks p3a6aSample p3a6aTags
 def p3a6aRootAt (token : Nat) : Bool :=
   let s := rootState p3a6aStock 7 token
@@ -4738,8 +4738,8 @@ def p4a6aMoves := dagMoves p4a6aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p4a6aAutos : DagMovesOK p4a6aMask p4a6aGoal 256 p4a6aMoves := dagMovesOfCheck (by decide +kernel)
-def p4a6aSample : DagSample := (0x1080c5c2c148a0560b0782c0c040300c0c021080442281502c1a0b030284205030140c0c108241a0c118884a0506824542203814542812890540a130881a05,28)
-def p4a6aTags := dagTraceTags p4a6aMask 28 (dagTagBases p4a6aStock 0x604025a7879c9444075299b382469ab69a1 0xf0e4b5e78304d54f1b5ab5f2b276b8d4fa9 28) 7 p4a6aData
+def p4a6aSample : DagSample := (0x170b04a241582c1e0b0301042030300c0c0210804540b0682c4205030144228108240c0c030284622068305428068144c22150284a05148a05422068240e05,28)
+def p4a6aTags := dagTraceTags p4a6aMask 28 (dagTagBases p4a6aStock 0xc00454cb067b2ac8192913760c6436fa093 0xe4d657cb0603aedb29ad3bb49d6574b669b 28) 7 p4a6aData
 def p4a6aCheck := dagCheckNode p4a6aMask p4a6aGoal none (dagKnownCloses p4a6aGoal p4a6aCuts) 66 p4a6aStates p4a6aMoves p4a6aLinks p4a6aSample p4a6aTags
 def p4a6aRootAt (token : Nat) : Bool :=
   let s := rootState p4a6aStock 7 token
@@ -4806,8 +4806,8 @@ def p6aMoves := dagMoves p6aMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p6aAutos : DagMovesOK p6aMask p6aGoal 256 p6aMoves := dagMovesOfCheck (by decide +kernel)
-def p6aSample : DagSample := (0xe030682c0d048560b1a050360b1c0c05a2c0782c26110e85470281a0c05c2c098484201,16)
-def p6aTags := dagTraceTags p6aMask 16 (dagTagBases p6aStock 0x431c2a6ad594c924348214e1 0x5b1dee7ab7b4c9ac34c615e3 16) 9 p6aData
+def p6aSample : DagSample := (0xb0486814150281a09198c85c2c0e85426031e0b05422098444c22068304201,14)
+def p6aTags := dagTraceTags p6aMask 14 (dagTagBases p6aStock 0xcd328834891a2a9504c9 0x6cd72e836cb5a6ad706cb 14) 9 p6aData
 def p6aCheck := dagCheckNode p6aMask p6aGoal none (dagKnownCloses p6aGoal p6aCuts) 1 p6aStates p6aMoves p6aLinks p6aSample p6aTags
 def p6aRootAt (token : Nat) : Bool :=
   let s := rootState p6aStock 9 token
@@ -5443,6 +5443,92 @@ theorem p3bLower : Lower p3bMask p3bStock p3bGoal 7 := by
     intro b h
     rcases h with rfl <;> decide +kernel
 
+def p2b3aMask : Word := 0xf000f000f000f000f000f000f000f0
+abbrev p2b3aGoal : Word := targetWord &&& p2b3aMask
+def p2b3aStock := projectDAGStock p2b3aMask sBase [0, 1, 4, 5, 6]
+def p2b3aFact : Bound := (p2b3aMask,p2b3aStock,6,p2b3aGoal)
+def p2b3aWitnesses := unpackWitnesses p2b3aStock [18469, 264198, 542772, 789029, 1051205]
+def p2b3aCuts : List Bound := [p1a2b3aFact]
+def p2b3aLinks : DagLinks := dagLookupLinks 0x0 0x0 2 1 1 1 0 1
+def p2b3aData : Forest := fun _ => (0,0)
+def p2b3aStates := dagTrace p2b3aMask p2b3aStock 5 p2b3aData
+def p2b3aMoveCert : List (DagMoveRecord 256) := []
+def p2b3aMoves := dagMoves p2b3aMoveCert
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem p2b3aAutos : DagMovesOK p2b3aMask p2b3aGoal 256 p2b3aMoves := dagMovesOfCheck (by decide +kernel)
+def p2b3aSample : DagSample := (0,0)
+def p2b3aTags : Nat → List DagSignals := fun _ => []
+def p2b3aCheck := dagCheckNode p2b3aMask p2b3aGoal none (dagKnownCloses p2b3aGoal p2b3aCuts) 0 p2b3aStates p2b3aMoves p2b3aLinks p2b3aSample p2b3aTags
+def p2b3aRootAt (token : Nat) : Bool :=
+  let s := rootState p2b3aStock 5 token
+  !dagAllowedRoot p2b3aWitnesses s.2.1 || dagLocal p2b3aMask p2b3aGoal none (dagKnownCloses p2b3aGoal p2b3aCuts) s ||
+  dagRef 0 p2b3aStates p2b3aMoves p2b3aLinks 0 token s
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem p2b3aRootAll_0 : treeBlock 0 32 p2b3aRootAt = true := by decide +kernel
+theorem p2b3aRootAll : treeBlock 0 32 p2b3aRootAt = true := p2b3aRootAll_0
+theorem p2b3aNodeAll : treeBlock 0 0 p2b3aCheck = true := rfl
+theorem p2b3aRoots : dagCheckRoots p2b3aMask p2b3aGoal none (dagKnownCloses p2b3aGoal p2b3aCuts) p2b3aWitnesses (dagRef 0 p2b3aStates p2b3aMoves p2b3aLinks 0) p2b3aStock 5 = true := p2b3aRootAll
+theorem p2b3aKnown : Known p2b3aCuts := (extendKnown (show Known [] from fun _ h => False.elim (List.not_mem_nil h)) p1a2b3aLower)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem p2b3aLower : Lower p2b3aMask p2b3aStock p2b3aGoal 6 := by
+  apply lowerDag _ _ _ _ p2b3aAutos _ _ _ p2b3aKnown _ p2b3aRoots p2b3aNodeAll
+  · unfold Masked; decide +kernel
+  · unfold Masked; decide +kernel
+  · unfold properWord; decide +kernel
+  · intro c h; cases h
+  · exact stockMaskedOfCheck (by decide +kernel)
+  · decide +kernel
+  · decide +kernel
+  · simp only [p2b3aCuts, List.mem_cons, List.not_mem_nil, or_false]
+    intro b h
+    rcases h with rfl <;> decide +kernel
+
+def p1b4aMask : Word := 0xcccc0000cccc0000cccc0000cccc
+abbrev p1b4aGoal : Word := targetWord &&& p1b4aMask
+def p1b4aStock := projectDAGStock p1b4aMask sBase [0, 2, 3, 5, 6]
+def p1b4aFact : Bound := (p1b4aMask,p1b4aStock,6,p1b4aGoal)
+def p1b4aWitnesses := unpackWitnesses p1b4aStock [17443, 263174, 541738, 788003, 1050179]
+def p1b4aCuts : List Bound := [p1b2a4aFact]
+def p1b4aLinks : DagLinks := dagLookupLinks 0x0 0x0 2 1 1 1 0 1
+def p1b4aData : Forest := fun _ => (0,0)
+def p1b4aStates := dagTrace p1b4aMask p1b4aStock 5 p1b4aData
+def p1b4aMoveCert : List (DagMoveRecord 256) := []
+def p1b4aMoves := dagMoves p1b4aMoveCert
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem p1b4aAutos : DagMovesOK p1b4aMask p1b4aGoal 256 p1b4aMoves := dagMovesOfCheck (by decide +kernel)
+def p1b4aSample : DagSample := (0,0)
+def p1b4aTags : Nat → List DagSignals := fun _ => []
+def p1b4aCheck := dagCheckNode p1b4aMask p1b4aGoal none (dagKnownCloses p1b4aGoal p1b4aCuts) 0 p1b4aStates p1b4aMoves p1b4aLinks p1b4aSample p1b4aTags
+def p1b4aRootAt (token : Nat) : Bool :=
+  let s := rootState p1b4aStock 5 token
+  !dagAllowedRoot p1b4aWitnesses s.2.1 || dagLocal p1b4aMask p1b4aGoal none (dagKnownCloses p1b4aGoal p1b4aCuts) s ||
+  dagRef 0 p1b4aStates p1b4aMoves p1b4aLinks 0 token s
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem p1b4aRootAll_0 : treeBlock 0 32 p1b4aRootAt = true := by decide +kernel
+theorem p1b4aRootAll : treeBlock 0 32 p1b4aRootAt = true := p1b4aRootAll_0
+theorem p1b4aNodeAll : treeBlock 0 0 p1b4aCheck = true := rfl
+theorem p1b4aRoots : dagCheckRoots p1b4aMask p1b4aGoal none (dagKnownCloses p1b4aGoal p1b4aCuts) p1b4aWitnesses (dagRef 0 p1b4aStates p1b4aMoves p1b4aLinks 0) p1b4aStock 5 = true := p1b4aRootAll
+theorem p1b4aKnown : Known p1b4aCuts := (extendKnown (show Known [] from fun _ h => False.elim (List.not_mem_nil h)) p1b2a4aLower)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem p1b4aLower : Lower p1b4aMask p1b4aStock p1b4aGoal 6 := by
+  apply lowerDag _ _ _ _ p1b4aAutos _ _ _ p1b4aKnown _ p1b4aRoots p1b4aNodeAll
+  · unfold Masked; decide +kernel
+  · unfold Masked; decide +kernel
+  · unfold properWord; decide +kernel
+  · intro c h; cases h
+  · exact stockMaskedOfCheck (by decide +kernel)
+  · decide +kernel
+  · decide +kernel
+  · simp only [p1b4aCuts, List.mem_cons, List.not_mem_nil, or_false]
+    intro b h
+    rcases h with rfl <;> decide +kernel
+
 def p3b4aMask : Word := 0xff000000ff000000ff000000ff00
 abbrev p3b4aGoal : Word := targetWord &&& p3b4aMask
 def p3b4aStock := projectDAGStock p3b4aMask sBase [0, 1, 2, 5, 6]
@@ -5659,92 +5745,6 @@ theorem p3a4bLower : Lower p3a4bMask p3a4bStock p3a4bGoal 6 := by
     intro b h
     rcases h with rfl <;> decide +kernel
 
-def p2b3aMask : Word := 0xf000f000f000f000f000f000f000f0
-abbrev p2b3aGoal : Word := targetWord &&& p2b3aMask
-def p2b3aStock := projectDAGStock p2b3aMask sBase [0, 1, 4, 5, 6]
-def p2b3aFact : Bound := (p2b3aMask,p2b3aStock,6,p2b3aGoal)
-def p2b3aWitnesses := unpackWitnesses p2b3aStock [18469, 264198, 542772, 789029, 1051205]
-def p2b3aCuts : List Bound := [p1a2b3aFact]
-def p2b3aLinks : DagLinks := dagLookupLinks 0x0 0x0 2 1 1 1 0 1
-def p2b3aData : Forest := fun _ => (0,0)
-def p2b3aStates := dagTrace p2b3aMask p2b3aStock 5 p2b3aData
-def p2b3aMoveCert : List (DagMoveRecord 256) := []
-def p2b3aMoves := dagMoves p2b3aMoveCert
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem p2b3aAutos : DagMovesOK p2b3aMask p2b3aGoal 256 p2b3aMoves := dagMovesOfCheck (by decide +kernel)
-def p2b3aSample : DagSample := (0,0)
-def p2b3aTags : Nat → List DagSignals := fun _ => []
-def p2b3aCheck := dagCheckNode p2b3aMask p2b3aGoal none (dagKnownCloses p2b3aGoal p2b3aCuts) 0 p2b3aStates p2b3aMoves p2b3aLinks p2b3aSample p2b3aTags
-def p2b3aRootAt (token : Nat) : Bool :=
-  let s := rootState p2b3aStock 5 token
-  !dagAllowedRoot p2b3aWitnesses s.2.1 || dagLocal p2b3aMask p2b3aGoal none (dagKnownCloses p2b3aGoal p2b3aCuts) s ||
-  dagRef 0 p2b3aStates p2b3aMoves p2b3aLinks 0 token s
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem p2b3aRootAll_0 : treeBlock 0 32 p2b3aRootAt = true := by decide +kernel
-theorem p2b3aRootAll : treeBlock 0 32 p2b3aRootAt = true := p2b3aRootAll_0
-theorem p2b3aNodeAll : treeBlock 0 0 p2b3aCheck = true := rfl
-theorem p2b3aRoots : dagCheckRoots p2b3aMask p2b3aGoal none (dagKnownCloses p2b3aGoal p2b3aCuts) p2b3aWitnesses (dagRef 0 p2b3aStates p2b3aMoves p2b3aLinks 0) p2b3aStock 5 = true := p2b3aRootAll
-theorem p2b3aKnown : Known p2b3aCuts := (extendKnown (show Known [] from fun _ h => False.elim (List.not_mem_nil h)) p1a2b3aLower)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem p2b3aLower : Lower p2b3aMask p2b3aStock p2b3aGoal 6 := by
-  apply lowerDag _ _ _ _ p2b3aAutos _ _ _ p2b3aKnown _ p2b3aRoots p2b3aNodeAll
-  · unfold Masked; decide +kernel
-  · unfold Masked; decide +kernel
-  · unfold properWord; decide +kernel
-  · intro c h; cases h
-  · exact stockMaskedOfCheck (by decide +kernel)
-  · decide +kernel
-  · decide +kernel
-  · simp only [p2b3aCuts, List.mem_cons, List.not_mem_nil, or_false]
-    intro b h
-    rcases h with rfl <;> decide +kernel
-
-def p1b4aMask : Word := 0xcccc0000cccc0000cccc0000cccc
-abbrev p1b4aGoal : Word := targetWord &&& p1b4aMask
-def p1b4aStock := projectDAGStock p1b4aMask sBase [0, 2, 3, 5, 6]
-def p1b4aFact : Bound := (p1b4aMask,p1b4aStock,6,p1b4aGoal)
-def p1b4aWitnesses := unpackWitnesses p1b4aStock [17443, 263174, 541738, 788003, 1050179]
-def p1b4aCuts : List Bound := [p1b2a4aFact]
-def p1b4aLinks : DagLinks := dagLookupLinks 0x0 0x0 2 1 1 1 0 1
-def p1b4aData : Forest := fun _ => (0,0)
-def p1b4aStates := dagTrace p1b4aMask p1b4aStock 5 p1b4aData
-def p1b4aMoveCert : List (DagMoveRecord 256) := []
-def p1b4aMoves := dagMoves p1b4aMoveCert
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem p1b4aAutos : DagMovesOK p1b4aMask p1b4aGoal 256 p1b4aMoves := dagMovesOfCheck (by decide +kernel)
-def p1b4aSample : DagSample := (0,0)
-def p1b4aTags : Nat → List DagSignals := fun _ => []
-def p1b4aCheck := dagCheckNode p1b4aMask p1b4aGoal none (dagKnownCloses p1b4aGoal p1b4aCuts) 0 p1b4aStates p1b4aMoves p1b4aLinks p1b4aSample p1b4aTags
-def p1b4aRootAt (token : Nat) : Bool :=
-  let s := rootState p1b4aStock 5 token
-  !dagAllowedRoot p1b4aWitnesses s.2.1 || dagLocal p1b4aMask p1b4aGoal none (dagKnownCloses p1b4aGoal p1b4aCuts) s ||
-  dagRef 0 p1b4aStates p1b4aMoves p1b4aLinks 0 token s
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem p1b4aRootAll_0 : treeBlock 0 32 p1b4aRootAt = true := by decide +kernel
-theorem p1b4aRootAll : treeBlock 0 32 p1b4aRootAt = true := p1b4aRootAll_0
-theorem p1b4aNodeAll : treeBlock 0 0 p1b4aCheck = true := rfl
-theorem p1b4aRoots : dagCheckRoots p1b4aMask p1b4aGoal none (dagKnownCloses p1b4aGoal p1b4aCuts) p1b4aWitnesses (dagRef 0 p1b4aStates p1b4aMoves p1b4aLinks 0) p1b4aStock 5 = true := p1b4aRootAll
-theorem p1b4aKnown : Known p1b4aCuts := (extendKnown (show Known [] from fun _ h => False.elim (List.not_mem_nil h)) p1b2a4aLower)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem p1b4aLower : Lower p1b4aMask p1b4aStock p1b4aGoal 6 := by
-  apply lowerDag _ _ _ _ p1b4aAutos _ _ _ p1b4aKnown _ p1b4aRoots p1b4aNodeAll
-  · unfold Masked; decide +kernel
-  · unfold Masked; decide +kernel
-  · unfold properWord; decide +kernel
-  · intro c h; cases h
-  · exact stockMaskedOfCheck (by decide +kernel)
-  · decide +kernel
-  · decide +kernel
-  · simp only [p1b4aCuts, List.mem_cons, List.not_mem_nil, or_false]
-    intro b h
-    rcases h with rfl <;> decide +kernel
-
 def p0a6bMask : Word := 0x55555555555555550000000000000000
 abbrev p0a6bGoal : Word := targetWord &&& p0a6bMask
 def p0a6bStock := projectDAGStock p0a6bMask sBase [1, 2, 3, 4, 5]
@@ -5759,8 +5759,8 @@ def p0a6bMoves := dagMoves p0a6bMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem p0a6bAutos : DagMovesOK p0a6bMask p0a6bGoal 256 p0a6bMoves := dagMovesOfCheck (by decide +kernel)
-def p0a6bSample : DagSample := (0x2d148ec723c1c0f86c371b0b04c23130b04a2c1208c423a1b0d46c231888c4a2c1a08c642c1c0ac54351a0b8543a190d44a27128e854351888c443a1c0b44a,28)
-def p0a6bTags := dagTraceTags p0a6bMask 28 (dagTagBases p0a6bStock 0x783ba8ae000d121fb62611e31594c14c069 0x78302daf5a2d93bd92b695a6d5b6ca5d66d 28) 7 p0a6bData
+def p0a6bSample : DagSample := (0x3d1c8ec72371b0f0682c140b04c231308c4423108e86c351b0b04a23128b07023190b06823188e8642d128b85435128e8702b150d4682e130e854351889c4a,28)
+def p0a6bTags := dagTraceTags p0a6bMask 28 (dagTagBases p0a6bStock 0xf067c52c8041643679299276252cc098a83 0xf0604d6dc5576cbc3539b63cad6de3aaab3 28) 7 p0a6bData
 def p0a6bCheck := dagCheckNode p0a6bMask p0a6bGoal none (dagKnownCloses p0a6bGoal p0a6bCuts) 66 p0a6bStates p0a6bMoves p0a6bLinks p0a6bSample p0a6bTags
 def p0a6bRootAt (token : Nat) : Bool :=
   let s := rootState p0a6bStock 7 token
@@ -5947,22 +5947,22 @@ abbrev prootGoal : Word := targetWord &&& prootMask
 def prootStock := projectDAGStock prootMask sBase [0, 1, 2, 3, 4, 5, 6]
 def prootFact : Bound := (prootMask,prootStock,12,prootGoal)
 def prootWitnesses := unpackWitnesses prootStock [6157, 264198, 525318, 789005, 1050131, 1311265, 1573441]
-def prootCuts : List Bound := [p5aFact, p6aFact, p1aFact, p2aFact, p3aFact, p4aFact, p0aFact, p0a6aFact, p1bFact, p2bFact, p1b2aFact, p1a2bFact, p3bFact, p3b4aFact, p4bFact, p3a4bFact, p2b3aFact, p1b4aFact, p2a3bFact, p1a4bFact, p6bFact, p1a3aFact, p0a6bFact, p2a4aFact]
-def prootLinks : DagLinks := dagLookupLinks 0x6403201900c806403201900c7163831c18e0c7063831c18e0c6163031818a2c50620b101880c406203101880c406203101880c406203101880c406203101880c406203101880c406203101880c406203101862c3061830c1860c306183085840c116083041820c106083041820c106083041820c106083041820c016002fc57e0bf05f0af45746b98dc4ade56e1b615ac6cad632aeb56cab25581ab8d54aa65521a88d442a034e2a68d2ca943482a38d1868853e69e14d9a6853229634ac6525290940c912481231901c78a3c11d18e8468e3231908c0c5122450e4868c28e1410a0848c24210308083140ce042fe47f03f45f64fb07d83ec1f42fa07c13c99daae76703b65da6ccc762bb01574cb0a53527291dc82c3c51b30bdc54a2550fb065826c0d6042803e001 0xb5c38b492cb5c38b392cb5c38b292cb5c38b192cb4c38b392cb4c38b292cb4c38b192cb3c38b292cb3c38b192cb2c38b192c84314b0012aec38a8937a692c916378b62b8362082314a562081314a4620803147f0087e314af0127d008aec38aa937a392c9a6378962b7c620a26207b314aec38ab937a192c9e6378862b7a62079314ad012ab92c7831477008acc48ab92c76314aa92c75314740087331472008aaf447131470008a8f446f314a9948a8f446e3146d0086c0086b314a7012a6c38a4937a392c976378e62b6a620a262069314a6c38a5937a192c9c6378d62b68620a592c67314a4f4466314a3c38a2937a192c9b6379562b656209f92c9e92c9c620a0c489ff449e92c9b6209432a9d9489c92c9b6209332a9a92c97620966209af44956209434299c489893c97f4496c389562093342943149300891f4490c388e6208631e9294891f448d6208531e90f448f9488ef448dc388bf4489c38863368c6488bf4488c388792c853368a63c89f4488c3887c3886f4485c3883c38809377c92c756376f62b6a62084f447f6417b620743416931483c38819377a92c786376e62b6862082f447f9418192c7d62a6d341773356731480f447fc427ec387d6426c33572329663147cc387b9377a92c766377162b6562079f44749417892c6d64177635766207032a75f4474c4273c386c6357262971620703426ff446ec386d9426c9366b92c6ac38699376892c676376662b6562063c38609375c92c546374d62b47620393372f32b2531f1931464f445f6415b620533414c31f46314380412e01f240131800863c38619375a92c586374b62b45620403372d32b2331f1731462f445f9416192c5d62a4a341573355132b443142c0413f0353602b2901d220131600860f445fc425ec385d642563434933550329433143e0432b03521013150085cc385b9375a92c556374f62b426203d3373532b2031f1431459f44539415892c4a641576355662b556204e32a1f0413402b2801f1300854f4453c4252c385164349635506294f6204e3423c0431e035330292701f1b011120084df444cc434bc384a942499364892c3b043320371d0291100847c38469374592c446374362b426203a3373132b2631f1031441f44389414092c2c6413f6353e62b3d6201f3413c32b3b31f3a3143002a39f4438c4237c38366432b63535620343431e335333293231f31314300422ff442ec432dc382c9422b9362a92c2964228343273371d329263141a01225f4424c4323c3822943219372092c1f6421e6361d62a1c6201b3361a02a19c38189371792c166371562b14620133371232b1131f103140fc380e9370d92c0c6370b62b0a620093370832b0731f06314050370402b0301f02013010080007f 13 4 12 8 0 5
-def prootData : Forest := fun i => decodeNode 8 20 0xc38a2c387bc3869c386692c66012650125fc385b0125ac485792c56f44509484df444c01249c384692c45f4444c38439374392c43c483ff443e92c3e9483c92c3b6203bf4436c483593c33f4432c38326203231431008319482ff442ef442b94829f4427c382764825f442463c22f4421c3821c381df441bc381bf4419c3818f441792c17f4416c4216c381664216c38159371592c15f441492c146351462014f4413c4213c3813629136201334213f4412c3812942129361292c12c38119371192c116371162b1162011f440fc380ef440d92c0df440cc420cc380c6420cc380b9370b92c0bf440a92c0a6350a62b0a6200af4409c4209c380964309629096200934209f4408c4308c3808942089360892c08c38079370792c076370762b0762007f440692c066350662b066200632b0631f0631406f4405c4205c38056430562005343053290531f053140504205f4404c4304c3804942049360492c0464204343043370431404f4403c4303c3803943039370392c03642036360362a03620033360302a03c38029370292c026370262b02620023370232b0231f0231402c38019370192c016370162b01620013370132b0131f01314010370102b0101f01013010080107f00 i
+def prootCuts : List Bound := [p5aFact, p6aFact, p1aFact, p2aFact, p3aFact, p4aFact, p0aFact, p0a6aFact, p1bFact, p2bFact, p1b2aFact, p1a2bFact, p3bFact, p2b3aFact, p1b4aFact, p3b4aFact, p4bFact, p3a4bFact, p1a2b3aFact, p2a3bFact, p1b2a4aFact, p1a4bFact, p2a3b4aFact, p1a3a4bFact, p6bFact, p0a6bFact, p1a3aFact, p2a4aFact]
+def prootLinks : DagLinks := dagLookupLinks 0xb405a02d01680b405a02d01662b305982cc1660b305982c85640b115882c05600b005802c01600b005802c01600b005802c01600b005802c01600b005802c01600af15782bc15e0af05782bc15c2ae0568ab415a0ad05682b415a0ad05682b415a0ad05682b415a0ad0560ab01562ab05582a85522a6352c6943482a38d14a8834139f94e5a6e53529a0ccc6625301978cb865a32c1958ca4a503262928c9064451c68d145ce2c314287343461830c0858c20e0e3061828c142083031810c082022fe37f03ecdf42f917c83e41f02f807b8bd85ea2f41789bc05de2ef07783bc1dc2ee07703a19c6add66b3b3dd92cc275dbad9560ca6a4e524a90f67bc38d1970b5650a2350eec61625b0d5842803e001 0xa6c38a592ca6c38a492ca6c38a392ca6c38a292ca5c38a492ca5c38a392ca5c38a292ca4c38a392ca4c38a292ca3c38a292c7f314a10129fc389a9379892c886378362b7e6207d3147c314976207b3147a00879314a0012780089fc389692c7762095620763149fc389c9379492c916378162b75620743149e0129c92c73314720089dc489c92c71314703146f0086e3146d0086c3146b0089af446a3149b9489af44693146800867008663149901298c38979379692c8c6378562b65620956206431498c389492c636206231497f446131496c38959379492c8f6378a62b606209292c9192c93c4892f449192c8f620909488f6208c6208b6208a6208ec488d93c8cf448bc388a62088f4487c38856208994888f4487f448694885f4483f448464883f4481c388092c8263c81c3880c387ec387b9377792c706376a62b656207ff447a641766206f341643147ec387c9377592c736376962b636207df447a9417c92c7862a6834172335623147bf447ac4279c3878642673356d3296131477c38769377592c716376c62b6062074f446f9417392c6864172635716206b32a70f446fc426ec38676356d6296c6206b3426af4469c3868942679366692c65c38649376392c626376162b606205ec385b9375792c4f6374962b43620363372d32b2431f193145ff445a641566204e3414831f42314350412c01f23013180085ec385c9375592c536374762b416203c3372b32b2231f173145df445a9415c92c5862a4634152335403142a0413b0352701d160085bf445ac4259c385864251343453354c3293f3143a04329035210131500857c38569375592c506374b62b3e620393373332b2031f1431454f444e9415392c46641526355162b506204a32a1f0413202b2601f130084ff444ec424dc38456354c6294b6204a3421e035310291b0111200849f4448c4347c3846942459364492c38043300371d0291100843c38429374192c406373f62b3e620373372f32b2531f103143df44359413c92c2a6413b6353a62b396201f3413831f373142e02a36f4435c4234c382963533620323431e335313293031f2f3142e0422df442cc432bc382a942299362892c27642263431d329253141a01224f4423c4322c38219372092c1f6421e6361d62a1c6201b3361a02a19c38189371792c166371562b14620133371232b1131f103140fc380e9370d92c0c6370b62b0a620093370832b0731f06314050370402b0301f02013010080007f 13 4 12 8 0 5
+def prootData : Forest := fun i => decodeNode 8 20 0xc3895c3876c3864c386192c61012600125ac385601255c485292c5194849f444801245c3842f4440c383f9373f92c3fc483bf443a92c3a9483962038c483393c31f4430c3830620309482df442cf442994827f442664824f442363c22c3821c381df4419c3818f441792c17f4416c4216c381664216c38159371592c15f441492c146351462014f4413c4213c3813629136201334213f4412c3812942129361292c12c38119371192c116371162b1162011f440fc380ef440d92c0df440cc420cc380c6420cc380b9370b92c0bf440a92c0a6350a62b0a6200af4409c4209c3809629096200934209f4408c4308c3808942089360892c08c38079370792c076370762b0762007f440692c066350662b066200631f0631406f4405c4205c380562005343053290531f053140504205f4404c4304c3804942049360492c04642043430431404f4403c4303c38039370392c03642036360362a03620033360302a03c38029370292c026370262b02620023370232b0231f0231402c38019370192c016370162b01620013370132b0131f01314010370102b0101f01013010080107f00 i
 def prootStates := dagTrace prootMask prootStock 11 prootData
 def prootMoveCert : List (DagMoveRecord 256) := []
 def prootMoves := dagMoves prootMoveCert
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem prootAutos : DagMovesOK prootMask prootGoal 256 prootMoves := dagMovesOfCheck (by decide +kernel)
-def prootSample : DagSample := (0xf0548c620c804304a1b8c8b844151a03c0a3f1b042240c054360a2a8148260359a0e6701d8c83a112782c8c54108247472108a0820303030d26c1500826522295042222c150b068269b05c6c2b1c854223c1c0ca642e13052280b050ec720d82c7432128148201,46)
-def prootTags := dagTraceTags prootMask 46 (dagTagBases prootStock 0x15a1c516fb904ac78645fd5220875068a3413922ac1c32213a0432b1a25910a534307280a1a40000b 0x1123cc52eb910ac38e645d5af6e7104cabcb7b2e463db333621c2239b2cb93b4b070f0a17fad7214b 46) 11 prootData
-def prootCheck := dagCheckNode prootMask prootGoal none (dagKnownCloses prootGoal prootCuts) 182 prootStates prootMoves prootLinks prootSample prootTags
+def prootSample : DagSample := (0x10980384c108c03a11269b0320b03090b47210888b0540b8444228030303a051c0b0924a2b1501c0a0c8246c320380c82092b1c8d26c229503012228544209148a00c12231280e1532990864a3c1c02c150982ce872170b0b44a33188a2501c0a074322180c8642351a02c1412814b84c2e1505a2c3b1c8d4622713066320782c360b3a1508201,60)
+def prootTags := dagTraceTags prootMask 60 (dagTagBases prootStock 0xc9418382e5c66e2ab921308a6b21d0316092e534512924c1b651a4b2252c4a4e81a19201f2205815a464d9c0dc14242c31180880d 0x94187a2e5ce6e3a0921118a6b29d25566b2403d716965d476148233276c5a2cdaa79681faa0328da075b9f0fcbcb52db9c84c91d 60) 11 prootData
+def prootCheck := dagCheckNode prootMask prootGoal none (dagKnownCloses prootGoal prootCuts) 167 prootStates prootMoves prootLinks prootSample prootTags
 def prootRootAt (token : Nat) : Bool :=
   let s := rootState prootStock 11 token
   !dagAllowedRoot prootWitnesses s.2.1 || dagLocal prootMask prootGoal none (dagKnownCloses prootGoal prootCuts) s ||
-  dagRef 182 prootStates prootMoves prootLinks 0 token s
+  dagRef 167 prootStates prootMoves prootLinks 0 token s
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem prootRootAll_0 : treeBlock 0 64 prootRootAt = true := by decide +kernel
@@ -6005,10 +6005,7 @@ set_option maxHeartbeats 0 in
 theorem prootNodeAll_144 : treeBlock 144 16 prootCheck = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem prootNodeAll_160 : treeBlock 160 16 prootCheck = true := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem prootNodeAll_176 : treeBlock 176 6 prootCheck = true := by decide +kernel
+theorem prootNodeAll_160 : treeBlock 160 7 prootCheck = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem prootNodeAll_m1_0 : treeBlock 0 32 prootCheck = true := @treeBlock_merge 0 16 16 prootCheck prootNodeAll_0 prootNodeAll_16
@@ -6026,25 +6023,22 @@ set_option maxHeartbeats 0 in
 theorem prootNodeAll_m1_128 : treeBlock 128 32 prootCheck = true := @treeBlock_merge 128 16 16 prootCheck prootNodeAll_128 prootNodeAll_144
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem prootNodeAll_m1_160 : treeBlock 160 22 prootCheck = true := @treeBlock_merge 160 16 6 prootCheck prootNodeAll_160 prootNodeAll_176
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 theorem prootNodeAll_m2_0 : treeBlock 0 64 prootCheck = true := @treeBlock_merge 0 32 32 prootCheck prootNodeAll_m1_0 prootNodeAll_m1_32
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem prootNodeAll_m2_64 : treeBlock 64 64 prootCheck = true := @treeBlock_merge 64 32 32 prootCheck prootNodeAll_m1_64 prootNodeAll_m1_96
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem prootNodeAll_m2_128 : treeBlock 128 54 prootCheck = true := @treeBlock_merge 128 32 22 prootCheck prootNodeAll_m1_128 prootNodeAll_m1_160
+theorem prootNodeAll_m2_128 : treeBlock 128 39 prootCheck = true := @treeBlock_merge 128 32 7 prootCheck prootNodeAll_m1_128 prootNodeAll_160
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem prootNodeAll_m3_0 : treeBlock 0 128 prootCheck = true := @treeBlock_merge 0 64 64 prootCheck prootNodeAll_m2_0 prootNodeAll_m2_64
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem prootNodeAll_m4_0 : treeBlock 0 182 prootCheck = true := @treeBlock_merge 0 128 54 prootCheck prootNodeAll_m3_0 prootNodeAll_m2_128
-theorem prootNodeAll : treeBlock 0 182 prootCheck = true := prootNodeAll_m4_0
-theorem prootRoots : dagCheckRoots prootMask prootGoal none (dagKnownCloses prootGoal prootCuts) prootWitnesses (dagRef 182 prootStates prootMoves prootLinks 0) prootStock 11 = true := prootRootAll
-theorem prootKnown : Known prootCuts := (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (show Known [] from fun _ h => False.elim (List.not_mem_nil h)) p2a4aLower) p0a6bLower) p1a3aLower) p6bLower) p1a4bLower) p2a3bLower) p1b4aLower) p2b3aLower) p3a4bLower) p4bLower) p3b4aLower) p3bLower) p1a2bLower) p1b2aLower) p2bLower) p1bLower) p0a6aLower) p0aLower) p4aLower) p3aLower) p2aLower) p1aLower) p6aLower) p5aLower)
+theorem prootNodeAll_m4_0 : treeBlock 0 167 prootCheck = true := @treeBlock_merge 0 128 39 prootCheck prootNodeAll_m3_0 prootNodeAll_m2_128
+theorem prootNodeAll : treeBlock 0 167 prootCheck = true := prootNodeAll_m4_0
+theorem prootRoots : dagCheckRoots prootMask prootGoal none (dagKnownCloses prootGoal prootCuts) prootWitnesses (dagRef 167 prootStates prootMoves prootLinks 0) prootStock 11 = true := prootRootAll
+theorem prootKnown : Known prootCuts := (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (extendKnown (show Known [] from fun _ h => False.elim (List.not_mem_nil h)) p2a4aLower) p1a3aLower) p0a6bLower) p6bLower) p1a3a4bLower) p2a3b4aLower) p1a4bLower) p1b2a4aLower) p2a3bLower) p1a2b3aLower) p3a4bLower) p4bLower) p3b4aLower) p1b4aLower) p2b3aLower) p3bLower) p1a2bLower) p1b2aLower) p2bLower) p1bLower) p0a6aLower) p0aLower) p4aLower) p3aLower) p2aLower) p1aLower) p6aLower) p5aLower)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem prootLower : Lower prootMask prootStock prootGoal 12 := by
@@ -6058,7 +6052,7 @@ theorem prootLower : Lower prootMask prootStock prootGoal 12 := by
   · decide +kernel
   · simp only [prootCuts, List.mem_cons, List.not_mem_nil, or_false]
     intro b h
-    rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> decide +kernel
+    rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> decide +kernel
 
 open PEqualNP.CircuitLowerBounds
 
